@@ -587,7 +587,7 @@ function S:loadMap()
     loadSample(self.sample,self.directory.."sounds/drill_install.ogg",false)
     g_messageCenter:subscribe(MessageType.PAUSE,self.onPause,self)
     g_messageCenter:subscribe(MessageType.PLAYER_PRE_TELEPORT,self.onTeleport,self)
-    Logging.info("[RFS] Farm Security 0.8.0.0 loaded, API v1 with optional RFA monitoring")
+    Logging.info("[RFS] Farm Security 1.0.0.0 loaded, API v1 with optional RFA monitoring")
 end
 function S:update(dt)
     RFS_Climb.check()

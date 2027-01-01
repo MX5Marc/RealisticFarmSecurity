@@ -23,7 +23,7 @@ The optional `#deviceName` string lives on the original camera or alarm under it
 
 ## Engine evidence
 
-The references below are relative to `C:/Users/marcc/Documents/FS25Development/References/Fs dataS 1.25 files/scripts_decompiled`. The local installation's `VERSION` file reports 1.26.0.0. The 1.25 folder label is unverified and decompilation may distort names and control flow. Only contract notes are retained. See also [the original tool contracts](Contracts.md) and [camera and alarm verification](Surveillance.md).
+The references below are relative to `%USERPROFILE%/Documents/FS25Development/References/Fs dataS 1.25 files/scripts_decompiled`. The local installation's `VERSION` file reports 1.26.0.0. The 1.25 folder label is unverified and decompilation may distort names and control flow. Only contract notes are retained. See also [the original tool contracts](Contracts.md) and [camera and alarm verification](Surveillance.md).
 
 | Local file and lines | Contract or call order checked |
 |---|---|

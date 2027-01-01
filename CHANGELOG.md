@@ -1,5 +1,12 @@
 # Realistic Farm Security
 
+## 1.0.0.0 · 1 January 2027 · First public release
+
+- Install floodlights, live CCTV, alarms and wall meters with the drill and ladder. Secure compatible shed doors, shutters and gates with padlocks.
+- Check coverage from the controller and read electricity use in F1. All eight tools work in single-player without other mods.
+- Link compatible Realistic Farm Administration for monitoring, theft and insurance integration and farm electricity totals.
+- Retain the gameplay and save format of 0.8.0.0. This release adds English and German mod descriptions, the distribution licence and installation guidance.
+
 ## 0.8.0.0 · 1 January 2027 · Monitoring and equipment management
 
 - Link live CCTV, alarm operation and surveillance evidence to an optional RFA monitoring contract. Keep full standalone operation and independent lighting, locks and wall meters.

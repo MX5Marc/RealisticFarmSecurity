@@ -15,7 +15,7 @@ Add a live wall camera, wall motion alarm and reusable padlock, controlled from 
 
 ## Engine contracts inspected before implementation
 
-Paths below use C:/Users/marcc/Documents/FS25Development/References/Fs dataS 1.25 files/scripts_decompiled. This local, decompiled reference predates the reported game version. The GIANTS IDE path below is %APPDATA%/Code/User/globalStorage/giantssoftware.farmingsimulator-ide. No reference code or stock game assets are distributed.
+Paths below use %USERPROFILE%/Documents/FS25Development/References/Fs dataS 1.25 files/scripts_decompiled. This local, decompiled reference predates the reported game version. The GIANTS IDE path below is %APPDATA%/Code/User/globalStorage/giantssoftware.farmingsimulator-ide. No reference code or stock game assets are distributed.
 
 | Local file and lines | Signature and ordering used |
 |---|---|

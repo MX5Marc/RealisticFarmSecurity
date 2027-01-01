@@ -8,7 +8,7 @@ Eight metres, a 0.18 m aiming tolerance around the front of the housing and the 
 
 ## Local engine checks · 30 December 2026
 
-Paths below are relative to `C:\Users\marcc\Documents\FS25Development\References\Fs dataS 1.25 files\scripts_decompiled`. The reference label differs from installed FS25 1.26.0.0. Use runtime results only for exercised paths. See [engine contracts](Contracts.md) and [meter tests](Electricity.md) for existing registration, sleep, time and ownership checks.
+Paths below are relative to `%USERPROFILE%\Documents\FS25Development\References\Fs dataS 1.25 files\scripts_decompiled`. The reference label differs from installed FS25 1.26.0.0. Use runtime results only for exercised paths. See [engine contracts](Contracts.md) and [meter tests](Electricity.md) for existing registration, sleep, time and ownership checks.
 
 | Files and lines | Signatures and sequence |
 |---|---|

@@ -1,0 +1,5 @@
+# Keep runtime text identical in the game ZIP on Windows and Linux.
+FS25_DM_RealisticFarmSecurity/**/*.xml text eol=lf
+FS25_DM_RealisticFarmSecurity/**/*.i3d text eol=lf
+FS25_DM_RealisticFarmSecurity/**/*.lua text eol=lf
+LICENSE.txt text eol=lf

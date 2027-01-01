@@ -14,7 +14,7 @@ A single native control may operate two leaves. Lock the control once. A second 
 
 ## Engine references checked before coding
 
-Local paths below are relative to C:/Users/marcc/Documents/FS25Development/References/Fs dataS 1.25 files/scripts_decompiled. The folder label predates FS25 1.26.0.0. Use the IDE checks and private native trials to assess the contracts actually exercised. No proprietary Lua or base-game artwork ships in the mod.
+Local paths below are relative to %USERPROFILE%/Documents/FS25Development/References/Fs dataS 1.25 files/scripts_decompiled. The folder label predates FS25 1.26.0.0. Use the IDE checks and private native trials to assess the contracts actually exercised. No proprietary Lua or base-game artwork ships in the mod.
 
 | Reference | Contract |
 |---|---|

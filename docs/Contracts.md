@@ -2,7 +2,7 @@
 
 Checked 28 December 2026. The installation VERSION and fresh log identify FS25 1.26.0.0, engine build 50804, with modDesc support up to 117. This build uses 116, matching the local WelshFencing hand-tool precedent. The decompiler folder label is 1.25. Local runtime evidence applies to the paths exercised. Untested paths retain version uncertainty.
 
-File references in the table are relative to `C:\Users\marcc\Documents\FS25Development\References\Fs dataS 1.25 files\scripts_decompiled`. These files remain outside the repo and package.
+File references in the table are relative to `%USERPROFILE%\Documents\FS25Development\References\Fs dataS 1.25 files\scripts_decompiled`. These files remain outside the repo and package.
 
 | Reference and lines | Contract used |
 |---|---|

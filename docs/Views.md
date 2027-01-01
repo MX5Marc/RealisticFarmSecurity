@@ -6,7 +6,7 @@ Keep walk-on and Activate mounting, collision, signed ascent and descent, free a
 
 ## Engine inspection
 
-These paths are relative to C:/Users/marcc/Documents/FS25Development/References/Fs dataS 1.25 files/scripts_decompiled. The label differs from the installed 1.26.0.0. Check the private runs before inferring runtime support.
+These paths are relative to %USERPROFILE%/Documents/FS25Development/References/Fs dataS 1.25 files/scripts_decompiled. The label differs from the installed 1.26.0.0. Check the private runs before inferring runtime support.
 
 | Game Lua | Call order and contracts |
 |---|---|
