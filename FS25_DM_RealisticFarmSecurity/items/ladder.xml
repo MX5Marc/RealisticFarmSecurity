@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<handTool type="securityKit">
+    <annotation>Derwen Modding</annotation>
+    <storeData>
+        <name>$l10n_rfs_ladder</name>
+        <functions><function>$l10n_rfs_ladderUse</function></functions>
+        <image>icons/store_ladder.dds</image>
+        <price>145</price>
+        <lifetime>1000</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <showInStore>true</showInStore>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>HANDTOOL</species>
+        <category>handtoolsMisc</category>
+        <canBeSold>true</canBeSold>
+    </storeData>
+    <base mass="7.4">
+        <filename>models/ladder.i3d</filename>
+        <typeDesc>$l10n_rfs_ladder</typeDesc>
+        <graphics node="graphics" lockFirstPerson="true"/>
+        <handNode node="handNode"/>
+        <firstPersonNode node="firstPersonNode"/>
+    </base>
+    <i3dMappings>
+        <i3dMapping id="graphics" node="0&gt;0"/>
+        <i3dMapping id="handNode" node="0&gt;1"/>
+        <i3dMapping id="firstPersonNode" node="0&gt;2"/>
+    </i3dMappings>
+</handTool>

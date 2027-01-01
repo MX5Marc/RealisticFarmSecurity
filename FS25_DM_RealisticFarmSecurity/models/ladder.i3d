@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="ladderScene" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="kit_diffuse.dds"/>
+    <File fileId="2" filename="kit_normal.dds"/>
+    <File fileId="3" filename="kit_specular.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="tradeFinish" materialId="1">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="ladder.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="ladder" nodeId="5">
+      <TransformGroup name="graphics" nodeId="6">
+        <Shape name="rails" shapeId="1" clipDistance="95" nodeId="7" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        <Shape name="treads" shapeId="2" clipDistance="95" nodeId="8" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        <TransformGroup name="foot" translation="0 0 0.45" nodeId="9"/>
+        <TransformGroup name="head" translation="0 3.35 -0.088" nodeId="10"/>
+        <TransformGroup name="rung01" translation="0 0.16 0" nodeId="11"/>
+        <TransformGroup name="rung02" translation="0 0.44 0" nodeId="12"/>
+        <TransformGroup name="rung03" translation="0 0.72 0" nodeId="13"/>
+        <TransformGroup name="rung04" translation="0 1 0" nodeId="14"/>
+        <TransformGroup name="rung05" translation="0 1.28 0" nodeId="15"/>
+        <TransformGroup name="rung06" translation="0 1.56 0" nodeId="16"/>
+        <TransformGroup name="rung07" translation="0 1.84 0" nodeId="17"/>
+        <TransformGroup name="rung08" translation="0 2.12 0" nodeId="18"/>
+        <TransformGroup name="rung09" translation="0 2.4 0" nodeId="19"/>
+        <TransformGroup name="rung10" translation="0 2.68 0" nodeId="20"/>
+        <TransformGroup name="rung11" translation="0 2.96 0" nodeId="21"/>
+        <TransformGroup name="rung12" translation="0 3.24 0" nodeId="22"/>
+      </TransformGroup>
+      <TransformGroup name="handNode" translation="0 1.62 0" rotation="-135.81 74.229 109.995" nodeId="23"/>
+      <TransformGroup name="firstPersonNode" translation="0.42 1.62 -0.59" nodeId="24"/>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

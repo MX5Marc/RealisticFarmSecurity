@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<modDesc descVersion="116">
+    <author>Derwen Modding</author>
+    <version>0.8.0.0</version>
+    <title><en>Realistic Farm Security</en></title>
+    <description><en><![CDATA[Fit floodlights, CCTV, motion alarms and electricity meters. Lock shed doors, shutters and gates. Check coverage with the controller and move fittings with the drill. Works standalone. With compatible Realistic Farm Administration, subscribe to monitoring for alarms and live CCTV. Buy equipment under Hand Tools. Single-player development build.]]></en></description>
+    <iconFilename>icon_realisticFarmSecurity.dds</iconFilename>
+    <multiplayer supported="false"/>
+    <l10n>
+        <text name="rfs_lamp"><en>PIR security floodlight</en></text>
+        <text name="rfs_ladder"><en>Aluminium ladder 3.4 m</en></text>
+        <text name="rfs_drill"><en>Cordless drill driver</en></text>
+        <text name="rfs_lampUse"><en>Position on your own building. Fit with a separate drill.</en></text>
+        <text name="rfs_ladderUse"><en>Reusable leaning ladder for building work.</en></text>
+        <text name="rfs_drillUse"><en>Hold to fit equipment. Use the secondary action to rename or remove it.</en></text>
+        <text name="rfs_camera"><en>Derwen C16 CCTV camera</en></text>
+        <text name="rfs_alarm"><en>Derwen A12 motion alarm</en></text>
+        <text name="rfs_padlock"><en>Derwen door and gate padlock</en></text>
+        <text name="rfs_remote"><en>Derwen security controller</en></text>
+        <text name="rfs_cameraUse"><en>Drill onto a wall. View live with the security controller.</en></text>
+        <text name="rfs_alarmUse"><en>Drill onto a wall. Arm with the controller. Detects your movement too.</en></text>
+        <text name="rfs_padlockUse"><en>Fit to a closed door or gate on your farm. Collect with the controller.</en></text>
+        <text name="rfs_remoteUse"><en>Check coverage, view CCTV, control alarms or collect nearby locks.</en></text>
+        <text name="rfs_positionCamera"><en>Position CCTV camera</en></text>
+        <text name="rfs_positionAlarm"><en>Position motion alarm</en></text>
+        <text name="rfs_cameraDone"><en>Camera fitted. Select it on the security controller.</en></text>
+        <text name="rfs_alarmDone"><en>Alarm fitted and disarmed. Arm with the security controller.</en></text>
+        <text name="rfs_padlockDone"><en>Gate locked. Use the security controller here to unlock.</en></text>
+        <text name="rfs_lock"><en>Lock closed door or gate</en></text>
+        <text name="rfs_doorDone"><en>Door locked. Use the security controller here to unlock.</en></text>
+        <text name="rfs_doorShort"><en>Door</en></text>
+        <text name="rfs_unlock"><en>Unlock and collect padlock</en></text>
+        <text name="rfs_gateHint"><en>Aim at a closed door panel or gate on your farm within 2.5 m</en></text>
+        <text name="rfs_closer"><en>Stand beside the selected padlock to unlock it</en></text>
+        <text name="rfs_unlocked"><en>Unlocked. Padlock collected.</en></text>
+        <text name="rfs_returned"><en>Unlocked. Collect the padlock from Hand Tools.</en></text>
+        <text name="rfs_watch"><en>View live CCTV</en></text>
+        <text name="rfs_close"><en>Leave live view</en></text>
+        <text name="rfs_noView"><en>Stand still on foot to view CCTV</en></text>
+        <text name="rfs_cycle"><en>Next security device</en></text>
+        <text name="rfs_service_standalone"><en>Monitoring   Standalone</en></text>
+        <text name="rfs_service_active"><en>RFA monitoring   Active</en></text>
+        <text name="rfs_service_grace"><en>RFA monitoring   Grace period</en></text>
+        <text name="rfs_service_inactive"><en>RFA monitoring   No contract</en></text>
+        <text name="rfs_service_suspended"><en>RFA monitoring   Suspended</en></text>
+        <text name="rfs_service_unavailable"><en>RFA monitoring   Unavailable</en></text>
+        <text name="rfs_serviceRequired"><en>Monitoring contract required</en></text>
+        <text name="rfs_serviceUnavailable"><en>Monitoring unavailable</en></text>
+        <text name="rfs_here"><en>Check here</en></text>
+        <text name="rfs_refresh"><en>Refresh coverage here</en></text>
+        <text name="rfs_lighting"><en>PIR lighting</en></text>
+        <text name="rfs_covered"><en>Covered</en></text>
+        <text name="rfs_unknown"><en>Unknown</en></text>
+        <text name="rfs_daylight"><en>Daylight</en></text>
+        <text name="rfs_none"><en>None</en></text>
+        <text name="rfs_offline"><en>Offline</en></text>
+        <text name="rfs_empty"><en>No devices connected</en></text>
+        <text name="rfs_changed"><en>Device changed. Check the selection.</en></text>
+        <text name="rfs_arm"><en>Arm motion alarm</en></text>
+        <text name="rfs_disarm"><en>Disarm alarm</en></text>
+        <text name="rfs_exitDelay"><en>Leave the area within 10 seconds. Your movement will trigger the alarm.</en></text>
+        <text name="rfs_silence"><en>Silence and disarm</en></text>
+        <text name="rfs_armed"><en>Armed</en></text>
+        <text name="rfs_disarmed"><en>Disarmed</en></text>
+        <text name="rfs_arming"><en>Arming</en></text>
+        <text name="rfs_sounding"><en>Triggered</en></text>
+        <text name="rfs_locked"><en>Locked</en></text>
+        <text name="rfs_live"><en>Live</en></text>
+        <text name="rfs_online"><en>Online</en></text>
+        <text name="rfs_cameraShort"><en>CCTV</en></text>
+        <text name="rfs_alarmShort"><en>Alarm</en></text>
+        <text name="rfs_padlockShort"><en>Gate</en></text>
+        <text name="rfs_position"><en>Position floodlight</en></text>
+        <text name="rfs_cancel"><en>Cancel fitting</en></text>
+        <text name="rfs_fix"><en>Hold to drill</en></text>
+        <text name="rfs_service"><en>Manage wall fitting</en></text>
+        <text name="rfs_serviceAim"><en>Aim at your installed wall fitting within 1.8 m</en></text>
+        <text name="rfs_rename"><en>Rename</en></text>
+        <text name="rfs_namePrompt"><en>Enter a name or leave blank to reset</en></text>
+        <text name="rfs_remove"><en>Remove and collect</en></text>
+        <text name="rfs_confirmRemove"><en>Remove this fitting? You can install it again with the drill.</en></text>
+        <text name="rfs_collected"><en>Fitting collected.</en></text>
+        <text name="rfs_menu"><en>Fitting removed. Collect it from Hand Tools.</en></text>
+        <text name="rfs_place"><en>Place ladder</en></text>
+        <text name="rfs_take"><en>Pick up ladder</en></text>
+        <text name="rfs_climb"><en>Climb ladder (or walk into centre)</en></text>
+        <text name="rfs_placed"><en>Walk into the centre to climb. Look down to collect.</en></text>
+        <text name="rfs_body"><en>Cannot deploy the ladder. Check the mod files.</en></text>
+        <text name="rfs_descend"><en>Use forward and back to climb or descend</en></text>
+        <text name="rfs_leave"><en>Step off ladder</en></text>
+        <text name="rfs_bad"><en>Aim at a clear wall of your own building within reach</en></text>
+        <text name="rfs_aim"><en>Position the fitting and aim at its centre</en></text>
+        <text name="rfs_next"><en>Select the drill, or activate the fitting again to cancel</en></text>
+        <text name="rfs_done"><en>Floodlight fitted. Automatic from dusk.</en></text>
+        <text name="rfs_near"><en>Stand near the foot of the ladder</en></text>
+        <text name="rfs_powerOn"><en>Lamp on   %g W</en></text>
+        <text name="rfs_powerIdle"><en>Standby   %g W</en></text>
+        <text name="rfs_powerOff"><en>Lamp off   0 W</en></text>
+        <text name="rfs_energy"><en>This month   %.3f %s</en></text>
+        <text name="rfs_litTime"><en>Lit   %d h %02d m %02d s</en></text>
+        <text name="rfs_noMeter"><en>Meter unavailable</en></text>
+        <text name="rfs_meter"><en>Derwen E100 electricity meter</en></text>
+        <text name="rfs_meterUse"><en>Drill onto an owned wall. Read measured usage in F1. Optional RFA support.</en></text>
+        <text name="rfs_positionMeter"><en>Position meter</en></text>
+        <text name="rfs_meterDone"><en>Meter fitted. Inspect with F1.</en></text>
+        <text name="rfs_meterFarm"><en>RFA metered loads</en></text>
+        <text name="rfs_meterEstimate"><en>RFA metered loads (est.)</en></text>
+        <text name="rfs_meterLocal"><en>Security devices only</en></text>
+        <text name="rfs_meterNow"><en>Now %s</en></text>
+        <text name="rfs_meterActive"><en>Active %d / %d</en></text>
+        <text name="rfs_meterToday"><en>Today %s</en></text>
+        <text name="rfs_meterMonth"><en>Month %s</en></text>
+        <text name="rfs_meterLast"><en>Last month %s</en></text>
+        <text name="rfs_meterPastPart"><en>Last (part) %s</en></text>
+        <text name="rfs_meterPartial"><en>Partial readings</en></text>
+        <text name="rfs_meterMissing"><en>Last month unavailable</en></text>
+    </l10n>
+    <extraSourceFiles>
+        <sourceFile filename="scripts/Electricity.lua"/>
+        <sourceFile filename="scripts/ElectricityStore.lua"/>
+        <sourceFile filename="scripts/Coverage.lua"/>
+        <sourceFile filename="scripts/Climb.lua"/>
+        <sourceFile filename="scripts/WallMeter.lua"/>
+        <sourceFile filename="scripts/DoorLocks.lua"/>
+        <sourceFile filename="scripts/GateLocks.lua"/>
+        <sourceFile filename="scripts/Surveillance.lua"/>
+        <sourceFile filename="scripts/Security.lua"/>
+    </extraSourceFiles>
+    <handToolSpecializations>
+        <specialization name="rfsKit" className="SecurityHandTool" filename="scripts/HandTool.lua"/>
+    </handToolSpecializations>
+    <handToolTypes>
+        <type name="securityKit" parent="base" filename="$dataS/scripts/handTools/HandTool.lua">
+            <specialization name="rfsKit"/>
+        </type>
+    </handToolTypes>
+    <storeItems>
+        <storeItem xmlFilename="items/lamp.xml"/>
+        <storeItem xmlFilename="items/camera.xml"/>
+        <storeItem xmlFilename="items/alarm.xml"/>
+        <storeItem xmlFilename="items/padlock.xml"/>
+        <storeItem xmlFilename="items/remote.xml"/>
+        <storeItem xmlFilename="items/meter.xml"/>
+        <storeItem xmlFilename="items/drill.xml"/>
+        <storeItem xmlFilename="items/ladder.xml"/>
+    </storeItems>
+</modDesc>
+

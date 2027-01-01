@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="alarmScene" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="kit_diffuse.dds"/>
+    <File fileId="2" filename="kit_normal.dds"/>
+    <File fileId="3" filename="kit_specular.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="litGlass" materialId="2" diffuseColor="1 1 1 1" emissiveColor="1 1 1 1">
+    </Material>
+    <Material name="tradeFinish" materialId="1">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="alarm.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="alarm" nodeId="6">
+      <TransformGroup name="graphics" nodeId="7">
+        <Shape name="bellBox" shapeId="1" clipDistance="95" nodeId="8" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        <Shape name="ledOn" shapeId="2" visibility="false" clipDistance="95" nodeId="9" castsShadows="false" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="handNode" translation="-0.045 0.045 -0.065" rotation="-135.81 74.229 109.995" nodeId="10"/>
+      <TransformGroup name="firstPersonNode" translation="0.24 0.28 -0.57" nodeId="11"/>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

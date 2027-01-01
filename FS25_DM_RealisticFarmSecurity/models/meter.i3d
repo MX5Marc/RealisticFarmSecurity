@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="meterScene" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="kit_diffuse.dds"/>
+    <File fileId="2" filename="kit_normal.dds"/>
+    <File fileId="3" filename="kit_specular.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="tradeFinish" materialId="1">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="meter.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="meter" nodeId="7">
+      <TransformGroup name="graphics" nodeId="8">
+        <Shape name="enclosure" shapeId="1" clipDistance="95" nodeId="9" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        <Shape name="seg11" translation="-0.066 0.057 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="10" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg14" translation="-0.066 0.031 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="11" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg17" translation="-0.066 0.044 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="12" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg21" translation="-0.05 0.057 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="13" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg24" translation="-0.05 0.031 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="14" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg27" translation="-0.05 0.044 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="15" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg31" translation="-0.034 0.057 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="16" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg34" translation="-0.034 0.031 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="17" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg37" translation="-0.034 0.044 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="18" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg41" translation="-0.018 0.057 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="19" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg44" translation="-0.018 0.031 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="20" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg47" translation="-0.018 0.044 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="21" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg51" translation="0.004 0.057 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="22" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg54" translation="0.004 0.031 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="23" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg57" translation="0.004 0.044 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="24" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg61" translation="0.02 0.057 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="25" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg64" translation="0.02 0.031 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="26" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg67" translation="0.02 0.044 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="27" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg71" translation="0.036 0.057 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="28" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg74" translation="0.036 0.031 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="29" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg77" translation="0.036 0.044 0.097" shapeId="2" visibility="false" clipDistance="14" nodeId="30" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="pulse" shapeId="3" visibility="false" clipDistance="14" nodeId="31" castsShadows="false" receiveShadows="true" materialIds="1"/>
+        <Shape name="seg12" translation="-0.06 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="32" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg13" translation="-0.06 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="33" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg15" translation="-0.072 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="34" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg16" translation="-0.072 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="35" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg22" translation="-0.044 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="36" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg23" translation="-0.044 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="37" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg25" translation="-0.056 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="38" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg26" translation="-0.056 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="39" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg32" translation="-0.028 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="40" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg33" translation="-0.028 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="41" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg35" translation="-0.04 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="42" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg36" translation="-0.04 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="43" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg42" translation="-0.012 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="44" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg43" translation="-0.012 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="45" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg45" translation="-0.024 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="46" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg46" translation="-0.024 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="47" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg52" translation="0.01 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="48" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg53" translation="0.01 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="49" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg55" translation="-0.002 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="50" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg56" translation="-0.002 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="51" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg62" translation="0.026 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="52" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg63" translation="0.026 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="53" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg65" translation="0.014 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="54" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg66" translation="0.014 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="55" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg72" translation="0.042 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="56" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg73" translation="0.042 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="57" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg75" translation="0.03 0.0375 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="58" castsShadows="false" receiveShadows="false" materialIds="1"/>
+        <Shape name="seg76" translation="0.03 0.0505 0.097" shapeId="4" visibility="false" clipDistance="14" nodeId="59" castsShadows="false" receiveShadows="false" materialIds="1"/>
+      </TransformGroup>
+      <TransformGroup name="handNode" translation="-0.045 0.045 -0.065" rotation="-135.81 74.229 109.995" nodeId="60"/>
+      <TransformGroup name="firstPersonNode" translation="0.245 0.279 -0.585" nodeId="61"/>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<modDesc descVersion="116">
+    <author>Derwen Modding</author><version>0.0.0.1</version>
+    <title><en>RFS isolated trial</en></title>
+    <description><en>Private Riverbend observer</en></description>
+    <iconFilename>icon.dds</iconFilename>
+    <multiplayer supported="false"/>
+    <extraSourceFiles><sourceFile filename="Trial.lua"/></extraSourceFiles>
+</modDesc>
