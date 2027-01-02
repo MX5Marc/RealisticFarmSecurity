@@ -8,7 +8,7 @@ Light up the yard when someone walks past, lock the shed at night and check the 
 
 ## Installation
 
-1. [Download FS25_DM_RealisticFarmSecurity.zip](https://github.com/MX5Marc/RealisticFarmSecurity/releases/download/v1.0.0.0/FS25_DM_RealisticFarmSecurity.zip) from the [GitHub release](https://github.com/MX5Marc/RealisticFarmSecurity/releases/tag/v1.0.0.0). The source code archives are for developers.
+1. [Download FS25_DM_RealisticFarmSecurity.zip](https://github.com/MX5Marc/RealisticFarmSecurity/releases/latest/download/FS25_DM_RealisticFarmSecurity.zip) from the [GitHub release](https://github.com/MX5Marc/RealisticFarmSecurity/releases/latest). The source code archives are for developers.
 2. Close the game and back up your save. Put the ZIP, still zipped and with its original name, in your Farming Simulator 25 mods folder. Keep only one copy.
 3. Enable **Realistic Farm Security** when loading your save. Find all eight items under **Hand Tools → Miscellaneous**.
 
