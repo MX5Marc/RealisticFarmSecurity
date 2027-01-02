@@ -79,6 +79,10 @@ local function model(o,a)
     if not exists(n) then return end
     link(getRootNode(),n)
     setVisibility(n,true)
+    if o.rfs.kind=="padlock" then
+        local keeper=getChild(n,"keeper")
+        if exists(keeper) then setVisibility(keeper,true) end
+    end
     S.move(n,a)
     return n
 end
@@ -128,7 +132,47 @@ local function register(o,a,n)
     S.registered[o]=true
     return true
 end
+-- Points in metres on each model. The lamp's outer bracket pivot stays
+-- accessible beyond the housing. The other three use front cover screws.
+local fixing={lamp={.128,.046,.089},meter={.094,-.113,.08946},
+              camera={.031,-.049,.031,math.sin(math.rad(20))},alarm={.075,-.035,.092}}
+local function restDrill()
+    local n=S.workingDrill
+    if n and exists(n) then
+        setTranslation(n,0,0,0)
+        setRotation(n,0,0,0)
+    end
+    S.workingDrill=nil
+end
+local function reachFixing(o,p,t)
+    local n,root=o.graphicalNode,o.rootNode
+    local f=fixing[t.tool.rfs.kind]
+    -- Only the camera-held visual can reach independently of the hand.
+    if not f or not p.camera or not p.camera.isFirstPerson or not exists(root) or not exists(n)
+        or getParent(root)~=p.camera.pitchNode or getParent(n)~=root then
+        restDrill()
+        return
+    end
+    local tip=getChild(n,"tip")
+    if not exists(tip) then restDrill(); return end
+    if S.workingDrill and S.workingDrill~=n then restDrill() end
+    S.workingDrill=n
+    -- The inward bit axis reverses X and Z. Subtract the rotated tip
+    -- from the contact point before transforming into the held root.
+    local tx,ty,tz=getTranslation(tip)
+    -- Approach the CCTV screw from below to clear the camera barrel.
+    local sn=f[4] or 0
+    local cs=math.sqrt(1-sn*sn)
+    local x,y,z=localToLocal(t.mesh,root,f[1]+tx,f[2]-cs*ty-sn*tz,f[3]-sn*ty+cs*tz)
+    local a,b,c=localDirectionToLocal(t.mesh,root,0,sn,-cs)
+    local u,v,w=localDirectionToLocal(t.mesh,root,0,cs,sn)
+    local k=math.min(S.elapsed/200,1)
+    k=k*k*(3-2*k)
+    setDirection(n,a,b,c,u,v,w)
+    setTranslation(n,x*k,y*k,z*k)
+end
 local function stop()
+    restDrill()
     if S.playing then stopSample(S.sample,0,0); S.playing=nil end
     S.elapsed=0
 end
@@ -258,6 +302,7 @@ local function held(o,p,dt)
         S.rejected=false
         if S.elapsed==0 and S.sample then playSample(S.sample,1,.55,0,0,0); S.playing=true end
         S.elapsed=S.elapsed+math.min(dt,100)
+        reachFixing(o,p,t)
         if S.elapsed>=4200 then
             commit(t,p)
             S.rejected=true
@@ -587,7 +632,7 @@ function S:loadMap()
     loadSample(self.sample,self.directory.."sounds/drill_install.ogg",false)
     g_messageCenter:subscribe(MessageType.PAUSE,self.onPause,self)
     g_messageCenter:subscribe(MessageType.PLAYER_PRE_TELEPORT,self.onTeleport,self)
-    Logging.info("[RFS] Farm Security 1.0.0.0 loaded, API v1 with optional RFA monitoring")
+    Logging.info("[RFS] Farm Security 1.0.0.5 loaded, API v1 with optional RFA monitoring")
 end
 function S:update(dt)
     RFS_Climb.check()

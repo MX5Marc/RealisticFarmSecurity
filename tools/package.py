@@ -25,6 +25,45 @@ for f in sorted(mod.rglob('*.i3d')):
     else:
         assert scene.xpath('//Scene/TransformGroup/*/@name')==['graphics','handNode','firstPersonNode']
         assert not scene.xpath('//Scene//*[@static="true" or @dynamic="true" or @kinematic="true"]')
+    if f.name in ('drill.i3d','padlock.i3d'):
+        lock=f.stem=='padlock'
+        assert set(scene.xpath('//Shape/@name'))==({'lock','keeper'} if lock else {'driverBody','chuck'})
+        if lock:
+            assert scene.xpath('//Shape[@name="keeper"]/@visibility')==['false']
+        assert len(scene.xpath('//Material'))==1
+        assert scene.xpath('//Files/File/@filename')==[f.stem+'_'+kind+'.dds' for kind in ('diffuse','normal','specular')]
+        for tag,side in [('diffuse',1024),('normal',512),('specular',512)]:
+            header=(f.parent/(f.stem+'_'+tag+'.dds')).read_bytes()[:128]
+            assert header[:4]==b'DDS ' and all(int.from_bytes(header[i:i+4],'little')==side for i in (12,16))
+            assert int.from_bytes(header[28:32],'little')==(side//4).bit_length()
+        if lock:
+            assert scene.xpath('//TransformGroup[@name="firstPersonNode"]/@rotation')==['0 180 0']
+        else:
+            assert scene.xpath('//TransformGroup[@name="graphics"]/TransformGroup[@name="tip"]/@translation')==['0 0.082 0.186']
+        print('PASS tool meshes and texture set',f.stem)
+    if f.name=='remote.i3d':
+        # HandToolUtil aligns the anchor to the pitch node using its inverse.
+        # The labelled face of the controller is local +Z, and the camera
+        # looks along pitch +Z. Check the resulting pose, including its side.
+        from math import radians, cos, sin, isclose
+        root=scene.xpath('/i3D/Scene/TransformGroup')[0]
+        fp=root.find("TransformGroup[@name='firstPersonNode']")
+        hand=root.find("TransformGroup[@name='handNode']")
+        assert hand.get('translation')=='0.130 0.012 0.032' and hand.get('rotation')=='113.618 -30.647 2.157'
+        assert scene.xpath('//Shape/@name')==['controller'] and len(scene.xpath('//Material'))==1
+        assert scene.xpath('//Files/File/@filename')==['rc1_'+kind+'.dds' for kind in ('diffuse','normal','specular')]
+        for tag,side in [('diffuse',1024),('normal',512),('specular',512)]:
+            with (f.parent/('rc1_'+tag+'.dds')).open('rb') as dds:
+                header=dds.read(128)
+            assert header[:4]==b'DDS ' and all(int.from_bytes(header[i:i+4],'little')==side for i in (12,16))
+            # GIANTS textureTool max stops at one 4 x 4 compression block.
+            assert int.from_bytes(header[28:32],'little')==(side//4).bit_length(), 'RC-1 missing mipmaps'
+        x,y,z=map(float,fp.get('translation').split())
+        pitch,yaw,roll=map(radians,map(float,fp.get('rotation','0 0 0').split()))
+        assert pitch==roll==0 and cos(yaw)<-0.99999 and z>0, 'controller face must point towards player'
+        held=(-cos(yaw)*x+sin(yaw)*z,-y,-sin(yaw)*x-cos(yaw)*z)
+        assert all(isclose(a,b,abs_tol=0.0001) for a,b in zip(held,(-0.17,-0.205,0.39))), 'controller moved'
+        print('PASS controller faces player at the original first-person position')
     if f.name=='lamp.i3d':
         beam,=scene.xpath('/i3D/Scene/TransformGroup/TransformGroup[@name="graphics"]/Light[@name="beam"]')
         assert beam.get('type')=='spot' and beam.get('visibility')=='false'
@@ -39,6 +78,21 @@ for f in sorted(mod.rglob('*.i3d')):
         names={o.get('name') for o in parts}
         assert len(parts)==51 and names=={'pulse','enclosure'}|{f'seg{i}{j}' for i in range(1,8) for j in range(1,8)}
         assert all(o.get('visibility')=='false' for o in parts if o.get('name')!='enclosure')
+        assert scene.xpath('//Files/File/@filename')==['e100_'+tag+'.dds' for tag in ('diffuse','normal','specular')]
+        assert len(scene.xpath('//Material'))==1 and len({o.get('shapeId') for o in parts})==4
+        strokes={o.get('name'):o for o in parts if o.get('name').startswith('seg')}
+        for i,x in enumerate((-.066,-.050,-.034,-.018,.004,.020,.036),1):
+            for j,(dx,y) in enumerate(((0,.057),(.006,.0505),(.006,.0375),(0,.031),(-.006,.0375),(-.006,.0505),(0,.044)),1):
+                seg=strokes[f'seg{i}{j}']
+                pos=list(map(float,seg.get('translation').split()))
+                assert len(pos)==3 and all(abs(a-b)<1e-6 for a,b in zip(pos,(x+dx,y,.09565)))
+                source='seg11' if j in (1,4,7) else 'seg12'
+                assert seg.get('shapeId')==strokes[source].get('shapeId') and seg.get('clipDistance')=='14'
+        for tag,side in [('diffuse',1024),('normal',512),('specular',512)]:
+            with (f.parent/('e100_'+tag+'.dds')).open('rb') as dds:
+                header=dds.read(128)
+            assert header[:4]==b'DDS ' and all(int.from_bytes(header[i:i+4],'little')==side for i in (12,16))
+            assert int.from_bytes(header[28:32],'little')==(side//4).bit_length(), 'E100 missing mipmaps'
         print('PASS electricity monitor has seven controllable digits and a status lamp')
 assert (mod/'models/lamp.i3d').is_file()
 assert (mod/'models/ladderBody.i3d').is_file()

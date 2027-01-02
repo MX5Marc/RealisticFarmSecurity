@@ -1,5 +1,26 @@
 # Realistic Farm Security
 
+## 1.0.0.5 · Padlock and drill
+
+- Replaced both tools and their shop images with the detailed Derwen models. Each has its own first-person position and right-hand grip.
+- Installed padlocks now hang from a steel eye on the gate or door. Existing locks keep their positions.
+- In first person the drill reaches the fixing during installation. It approaches the CCTV screw from below to clear the camera. Releasing the action brings the drill back.
+
+## 1.0.0.4 · Derwen E100
+
+- Updated the wall meter and shop image with a recessed seven-digit display, a numbered cover seal and ribbed cable glands. The green DATA light indicates a complete reading.
+- Kept the meter's purchase, mounting, saved identity, monthly kWh display and F1 readout. The seal and optical port are cosmetic.
+
+## 1.0.0.3 · Derwen RC-1
+
+- Replaced the original handheld and shop image with a contoured RC-1. The tick activates the selected device and the chevrons cycle devices. The standby display is static. CCTV still opens full screen.
+- Adjusted the right-hand grip for the new casing in live CCTV. Kept the first-person position, purchase, save identity and controls. No new dependencies.
+
+## 1.0.0.1 · Controller orientation
+
+- Turn the controller screen and buttons towards the player in first person and towards the character in live CCTV. Keep the same position on screen and in the right hand.
+- Use the Derwen Modding artwork in the mod selection menu.
+
 ## 1.0.0.0 · 1 January 2027 · First public release
 
 - Install floodlights, live CCTV, alarms and wall meters with the drill and ladder. Secure compatible shed doors, shutters and gates with padlocks.

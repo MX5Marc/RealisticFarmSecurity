@@ -6,14 +6,14 @@
   </Asset>
 
   <Files>
-    <File fileId="1" filename="kit_diffuse.dds"/>
-    <File fileId="2" filename="kit_normal.dds"/>
-    <File fileId="3" filename="kit_specular.dds"/>
+    <File fileId="1" filename="drill_diffuse.dds"/>
+    <File fileId="2" filename="drill_normal.dds"/>
+    <File fileId="3" filename="drill_specular.dds"/>
   </Files>
 
 
   <Materials>
-    <Material name="tradeFinish" materialId="1">
+    <Material name="drillFinish" materialId="1">
       <Texture fileId="1"/>
       <Normalmap fileId="2"/>
       <Glossmap fileId="3"/>
@@ -31,8 +31,8 @@
         <Shape name="driverBody" shapeId="2" clipDistance="95" nodeId="8" castsShadows="true" receiveShadows="true" materialIds="1"/>
         <TransformGroup name="tip" translation="0 0.082 0.186" nodeId="9"/>
       </TransformGroup>
-      <TransformGroup name="handNode" translation="-0.045 0.045 -0.065" rotation="-135.81 74.229 109.995" nodeId="10"/>
-      <TransformGroup name="firstPersonNode" translation="0.218 0.253 -0.459" nodeId="11"/>
+      <TransformGroup name="handNode" translation="-0.039 -0.004 -0.117" rotation="90 90 0" nodeId="10"/>
+      <TransformGroup name="firstPersonNode" translation="0.204 0.211 -0.459" nodeId="11"/>
     </TransformGroup>
   </Scene>
 

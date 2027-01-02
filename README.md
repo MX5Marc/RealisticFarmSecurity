@@ -1,8 +1,8 @@
-# Realistic Farm Security 1.0.0.0
+# Realistic Farm Security 1.0.0.5
 
 **Mod for Farming Simulator** by Derwen Modding · Farming Simulator 25 v1.26.0.0 · PC · Single-player
 
-Light up the yard when someone walks past, lock the shed at night and check the gates through live CCTV. Fit the equipment yourself with a cordless drill and ladder. Use the handheld controller to find gaps in coverage and the wall meter to see how much electricity your equipment uses.
+Light up the yard when someone walks past, lock the shed at night and check the gates through live CCTV. Fit the equipment yourself with a cordless drill and ladder. Use the handheld controller to find gaps in coverage and the Derwen E100 wall meter to see how much electricity your equipment uses.
 
 **No other mod is required.** If you use a compatible version of Realistic Farm Administration, its monitoring contract controls live cameras and alarms. Lights, locks and meters always work independently of the contract.
 

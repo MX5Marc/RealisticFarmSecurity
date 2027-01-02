@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <modDesc descVersion="117">
     <author>Derwen Modding</author>
-    <version>1.0.0.0</version>
+    <version>1.0.0.5</version>
     <title>
         <en>Realistic Farm Security</en>
     </title>
@@ -11,13 +11,39 @@ By Derwen Modding for Farming Simulator 25 on PC. Single-player only.
 
 Fit motion-activated floodlights, live CCTV cameras, alarms and an electricity meter to your farm buildings. Lock compatible doors, shutters and gates. Use the handheld controller to check coverage, watch a camera or arm an alarm.
 
-Find all eight items under Hand Tools > Miscellaneous. No other mod is required. With compatible Realistic Farm Administration, start a monitoring contract for live CCTV and alarms. Floodlights, padlocks and meters work without a contract.]]></en>
+Find all eight items under Hand Tools > Miscellaneous. No other mod is required. With compatible Realistic Farm Administration, start a monitoring contract for live CCTV and alarms. Floodlights, padlocks and meters work without a contract.
+
+Changelog 1.0.0.5
+- Updated the padlock, drill and shop images. The drill reaches the fixing during installation in first person.
+
+Changelog 1.0.0.4
+- New Derwen E100 wall meter with a recessed seven-digit display, sealed cover and ribbed cable glands.
+
+Changelog 1.0.0.3
+- New Derwen RC-1 controller with shaped grips and tactile controls. Activate a camera for the full-screen view.
+
+Changelog 1.0.0.1
+- The CCTV controller now faces you in first person and faces your character in live CCTV.
+- Updated the mod selection icon.]]></en>
         <de><![CDATA[Mod for Farming Simulator
 Von Derwen Modding für den Landwirtschafts-Simulator 25 auf dem PC. Nur für Einzelspieler.
 
 Montiere Fluter mit Bewegungsmelder, Überwachungskameras, Alarmanlagen und einen Stromzähler an deinen Hofgebäuden. Schließe geeignete Türen, Rolltore und Tore ab. Mit der Fernbedienung kannst du die Abdeckung prüfen, Livebilder ansehen und Alarmanlagen scharf schalten.
 
-Alle acht Geräte findest du unter Handgeräte > Sonstiges. Du brauchst keine weitere Mod. Mit einer kompatiblen Version von Realistic Farm Administration benötigst du für Livebilder und Alarmanlagen einen Überwachungsvertrag. Fluter, Vorhängeschlösser und Stromzähler funktionieren auch ohne Vertrag.]]></de>
+Alle acht Geräte findest du unter Handgeräte > Sonstiges. Du brauchst keine weitere Mod. Mit einer kompatiblen Version von Realistic Farm Administration benötigst du für Livebilder und Alarmanlagen einen Überwachungsvertrag. Fluter, Vorhängeschlösser und Stromzähler funktionieren auch ohne Vertrag.
+
+Changelog 1.0.0.5
+- Vorhängeschloss, Bohrschrauber und Shopbilder überarbeitet. Bei der Montage in der Ego-Perspektive erreicht der Schrauber die Befestigung.
+
+Changelog 1.0.0.4
+- Neuer Derwen E100 Stromzähler mit vertieftem siebenstelligem Display, plombierter Abdeckung und geriffelten Kabelverschraubungen.
+
+Changelog 1.0.0.3
+- Neue Derwen RC-1 Fernbedienung mit geformten Griffen und griffigen Tasten. Aktiviere eine Kamera für die Vollbildansicht.
+
+Changelog 1.0.0.1
+- Das Display der Fernbedienung zeigt jetzt in der Egoperspektive zu dir und im Livebild zu deiner Spielfigur.
+- Neues Symbol in der Mod-Auswahl.]]></de>
     </description>
     <iconFilename>icon_realisticFarmSecurity.dds</iconFilename>
     <multiplayer supported="false"/>
